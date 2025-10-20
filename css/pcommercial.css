@@ -1,0 +1,114 @@
+/* General Page Styling */
+body {
+    background-color: #d4d3d3 !important;
+    font-family: Arial, sans-serif;
+  }
+  
+  /* Container Padding */
+  .container {
+    padding-bottom: 40px; /* Space between cards and footer */
+  }
+  
+  /* Card Styling */
+  .custom-card {
+    background-color: #ffffff; /* White Background */
+    color: #333; /* Dark Gray Text */
+    border: 2px solid #007bff; /* Blue Border */
+    border-radius: 10px; /* Rounded Corners */
+    overflow: hidden;
+    transition: transform 0.3s ease-in-out;
+    height: 100%; /* Ensures all cards are the same height */
+    display: flex;
+    flex-direction: column;
+  }
+  
+  /* Hover Effect */
+  .custom-card:hover {
+    transform: scale(1.03);
+  }
+  
+  /* Ensure all card images are the same height */
+  .custom-card .card-img-top {
+    height: 200px;
+    object-fit: cover; /* Ensures images maintain aspect ratio */
+  }
+  
+  /* Card Body - Flexible Layout */
+  .custom-card .card-body {
+    flex-grow: 1; /* Makes sure body takes available space */
+  }
+  
+  /* Card Title */
+  .custom-card .card-title {
+    color: #007bff; /* Blue Title */
+    font-weight: bold;
+  }
+  
+  /* Price Styling */
+  .custom-card .price {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #28a745; /* Green Price */
+  }
+  
+  /* Card Footer - Button Alignment */
+  .custom-card .card-footer {
+    background: transparent;
+    border-top: none;
+    text-align: center;
+    padding: 10px;
+    margin-top: auto; /* Pushes footer to bottom */
+  }
+  
+  /* Custom Button */
+  .custom-btn {
+    background-color: #007bff !important; /* Force Primary Blue */
+    color: white !important;
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 10px;
+    text-decoration: none;
+    display: inline-block;
+    border: none;
+    transition: background 0.3s ease-in-out, transform 0.2s;
+    text-align: center;
+    cursor: pointer;
+  }
+  
+  /* Button Hover Effect */
+  .custom-btn:hover {
+    background-color: #0056b3 !important; /* Force Darker Blue */
+    transform: scale(1.05);
+  }
+  
+  /* Row Styling - Ensures Equal Height Cards */
+  .row-cols-md-3 .col {
+    display: flex;
+  }
+
+  /* Section Title and Description Styling */
+.photography-section {
+    background-color: #d4d3d3 !important; /* Light Gray Background */
+    padding: 40px 0; /* Top and Bottom Padding */
+    text-align: center; /* Center Align Text */
+    margin-bottom: 40px; /* Space before cards */
+  }
+  
+  .photography-section h2 {
+    font-size: 2.5rem;
+    color: #333; /* Dark Gray Text */
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+  
+  .photography-section p {
+    font-size: 1.2rem;
+    color: #555; /* Lighter Gray Text */
+    line-height: 1.5;
+    max-width: 800px;
+    margin: 0 auto; /* Center Align Paragraph */
+  }
+  
+  
